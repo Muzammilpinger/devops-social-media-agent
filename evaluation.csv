@@ -1,0 +1,31 @@
+idea_number,idea,platform,length_utf16,platform_fit,banned_words,call_to_action,brand_voice_and_grounding,overall,review_note
+1,"PULSE load test: 80 WebSocket clients and 92,800 message deliveries. Explain why connected clients and deliveries measure different things.",linkedin,916,PASS,PASS,PASS,FAIL,FAIL,Claims the test proved a bottleneck and verified stability without supporting measurements.
+1,"PULSE load test: 80 WebSocket clients and 92,800 message deliveries. Explain why connected clients and deliveries measure different things.",x,267,PASS,PASS,FAIL,PASS,FAIL,
+1,"PULSE load test: 80 WebSocket clients and 92,800 message deliveries. Explain why connected clients and deliveries measure different things.",instagram,399,PASS,PASS,FAIL,FAIL,FAIL,Claims verified responsiveness during spikes without supporting measurements.
+2,PULSE autoscaling: HPA increased replicas from 2 to 4 to 5 during load. Explain why the replica count should be shown with the load pattern.,linkedin,930,PASS,PASS,PASS,FAIL,FAIL,Overpromises that infrastructure will cost only what it needs.
+2,PULSE autoscaling: HPA increased replicas from 2 to 4 to 5 during load. Explain why the replica count should be shown with the load pattern.,x,273,PASS,PASS,FAIL,PASS,FAIL,
+2,PULSE autoscaling: HPA increased replicas from 2 to 4 to 5 during load. Explain why the replica count should be shown with the load pattern.,instagram,346,PASS,PASS,FAIL,FAIL,FAIL,Overstates how perfectly scaling maps to demand.
+3,PULSE gateway recovery measured about 7.878 seconds in one observed run. Explain why a single recovery observation should not be called an SLA.,linkedin,847,PASS,PASS,PASS,PASS,PASS,
+3,PULSE gateway recovery measured about 7.878 seconds in one observed run. Explain why a single recovery observation should not be called an SLA.,x,254,PASS,PASS,FAIL,PASS,FAIL,
+3,PULSE gateway recovery measured about 7.878 seconds in one observed run. Explain why a single recovery observation should not be called an SLA.,instagram,370,PASS,PASS,FAIL,PASS,FAIL,
+4,PULSE uses a local Kind Kubernetes cluster and Helm. Explain their distinct roles in reproducing a deployment.,linkedin,875,PASS,PASS,PASS,FAIL,FAIL,Adds the unsupported claim that this setup caught several configuration errors.
+4,PULSE uses a local Kind Kubernetes cluster and Helm. Explain their distinct roles in reproducing a deployment.,x,274,PASS,PASS,FAIL,PASS,FAIL,
+4,PULSE uses a local Kind Kubernetes cluster and Helm. Explain their distinct roles in reproducing a deployment.,instagram,357,PASS,PASS,FAIL,PASS,FAIL,
+5,PULSE uses Argo CD and GitHub Actions. Explain GitOps reconciliation versus CI checks.,linkedin,1201,PASS,PASS,PASS,FAIL,FAIL,Overstates what reconciliation guarantees about uptime and cluster state.
+5,PULSE uses Argo CD and GitHub Actions. Explain GitOps reconciliation versus CI checks.,x,272,PASS,PASS,FAIL,FAIL,FAIL,Claims GitOps eliminates manual configuration drift.
+5,PULSE uses Argo CD and GitHub Actions. Explain GitOps reconciliation versus CI checks.,instagram,425,PASS,PASS,FAIL,FAIL,FAIL,Equates desired-state reconciliation with keeping the cluster healthy 24/7.
+6,PULSE uses Prometheus and Grafana. Explain why collecting metrics and visualizing them are separate jobs.,linkedin,1075,PASS,PASS,PASS,FAIL,FAIL,Claims dashboard queries cannot interfere with ingestion.
+6,PULSE uses Prometheus and Grafana. Explain why collecting metrics and visualizing them are separate jobs.,x,269,PASS,PASS,FAIL,FAIL,FAIL,Guarantees that dashboard load never affects ingestion integrity.
+6,PULSE uses Prometheus and Grafana. Explain why collecting metrics and visualizing them are separate jobs.,instagram,316,PASS,PASS,FAIL,FAIL,FAIL,Claims architectural separation makes the system faster without a measured result.
+7,PULSE uses Redis and PostgreSQL. Explain the trade-off between fast transient data and durable records without assuming undocumented implementation details.,linkedin,908,PASS,PASS,PASS,FAIL,FAIL,Invents a sub-millisecond performance requirement.
+7,PULSE uses Redis and PostgreSQL. Explain the trade-off between fast transient data and durable records without assuming undocumented implementation details.,x,272,PASS,PASS,FAIL,PASS,FAIL,
+7,PULSE uses Redis and PostgreSQL. Explain the trade-off between fast transient data and durable records without assuming undocumented implementation details.,instagram,298,PASS,PASS,FAIL,PASS,FAIL,
+8,PULSE uses FastAPI and WebSockets. Explain one reason to use a persistent connection for real-time updates.,linkedin,953,PASS,PASS,PASS,FAIL,FAIL,Invents what PULSE streams and claims a significant latency reduction without evidence.
+8,PULSE uses FastAPI and WebSockets. Explain one reason to use a persistent connection for real-time updates.,x,271,PASS,PASS,FAIL,FAIL,FAIL,Claims sub-second latency without a measurement.
+8,PULSE uses FastAPI and WebSockets. Explain one reason to use a persistent connection for real-time updates.,instagram,375,PASS,PASS,FAIL,PASS,FAIL,
+9,PULSE uses Docker and Trivy. Explain how scanning container images fits into a DevOps workflow.,linkedin,824,PASS,PASS,PASS,FAIL,FAIL,Claims scanning can reduce risk without a dedicated auditor and adds unverified build-stage details.
+9,PULSE uses Docker and Trivy. Explain how scanning container images fits into a DevOps workflow.,x,278,PASS,PASS,FAIL,FAIL,FAIL,Promises early CVE detection without slowing deployment.
+9,PULSE uses Docker and Trivy. Explain how scanning container images fits into a DevOps workflow.,instagram,314,PASS,PASS,FAIL,FAIL,FAIL,Equates vulnerability scanning with guaranteeing every container is hardened.
+10,Continuum is a Swift macOS menu bar project for saving and restoring sessions. Explain how System Integrity Protection can limit what automation is allowed to restore.,linkedin,1027,PASS,PASS,PASS,PASS,PASS,
+10,Continuum is a Swift macOS menu bar project for saving and restoring sessions. Explain how System Integrity Protection can limit what automation is allowed to restore.,x,269,PASS,PASS,FAIL,PASS,FAIL,
+10,Continuum is a Swift macOS menu bar project for saving and restoring sessions. Explain how System Integrity Protection can limit what automation is allowed to restore.,instagram,364,PASS,PASS,FAIL,FAIL,FAIL,Uses promotional wording where a concrete engineering takeaway would fit the voice better.
