@@ -40,4 +40,4 @@ The main gaps were missing questions on X and Instagram and stronger claims than
 
 The live approval run uploaded a fallback cover, delivered the Gmail message, and added three approved calendar rows. A second live run was declined, and the calendar stayed at three rows.
 
-The two-minute demo video is pending. Show the input, all three drafts, the linked image, clicking Approve, and the three calendar rows.
+[Two-minute demo walkthrough](https://drive.google.com/file/d/1N5PpqWA2Og5u7fdDOX-7YQvu4diRtTXV/view) showing the recorded run inputs, draft excerpts, cover, approval and decline outcomes, calendar rows, and evaluation. The video uses annotated frames based on live execution data.
